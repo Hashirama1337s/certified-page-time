@@ -215,6 +215,7 @@ Text and data: CC BY 4.0 (`LICENSE`). Code: MIT (`LICENSE-CODE`).
 
 ## Related projects
 
+- [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton): Don Page's 1978 instanton has exactly one unstable direction, proved with two replayable certificates (DOI 10.5281/zenodo.24638248).
 - [certified-quantum-ball](https://github.com/Hashirama1337s/certified-quantum-ball): the certified one-loop quantum push on the Evans-Coleman critical solution, and its sign (toward trapping)
 - [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin): the certified spin ceiling of Bowen-York black holes
 - [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman): a certified critical collapse of radiation at the threshold of black-hole formation
