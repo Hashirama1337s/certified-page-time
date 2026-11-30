@@ -10,33 +10,31 @@ Moki & Julio · 2026 · version 1.0
 
 ## In plain words
 
-A black hole is not perfectly black. Stephen Hawking showed in 1974 that it glows faintly, and slowly evaporates. Our
-work is about the bookkeeping of that glow, counted in **entropy**: a measure of how many hidden ways a thing can be
-arranged, the physicist's word for missing information.
+**The big question.** A black hole is not perfectly black: Stephen Hawking showed in 1974 that it glows faintly and
+slowly evaporates. If quantum theory is right that information is never destroyed, what fell in must start coming back
+out. Don Page pinned down the moment: when the glow holds more **entropy** (a count of hidden arrangements, the physicist's
+measure of missing information) than the black hole has left. That is the **Page time**, when a black hole stops being
+a one-way door. When does it come?
 
-A black hole has an entropy fixed by the area of its surface. As it shrinks, that entropy goes down; the radiation it
-sends out carries entropy away, and the radiation's entropy goes up faster. How much faster is one number, β: for every
-unit of entropy the black hole loses, the radiation carries about 1.4847 units.
+**The picture.** An hourglass whose sand fluffs up as it lands. The top bulb holds the black hole's entropy, the bottom
+the glow's. Every grain that leaves the top takes about 1.4847 grains' worth of room at the bottom, so the bottom pile
+overtakes the top at a fixed moment. That ratio, β, sets the clock. **Where the picture breaks.** The sand runs faster
+as the top empties (a black hole gets hotter as it shrinks), so at the crossing, 53.81% of the way through its life, the
+hole still has 77% of its mass. And the bottom pile counts the glow on its own, ignoring its quantum links to the hole,
+so whether information really comes out then is not touched here.
 
-Don Page turned this bookkeeping into a clock. If quantum theory is right that information is never destroyed, the
-information that fell in must start coming back out once the radiation holds more entropy than the black hole has
-left. That moment is now called the **Page time**: the moment a black hole stops being a one-way door. For a large,
-non-spinning black hole that emits only light (photons) and gravitational waves (gravitons), β fixes it exactly: the
-Page time comes after 53.81% of its life. At that moment the black hole still has 77% of its mass but has already lost
-40% of its entropy.
+**The surprise.** One number fixes the whole clock, and Page computed it. He judged four or five digits reliable and
+printed more "as a challenge for someone to do a higher-precision calculation" (Page 2013,
+[arXiv:1301.4995](https://arxiv.org/abs/1301.4995)). Newton (2026) had certified the gravitons' share, at 1% width.
 
-Page computed β with a computer, wrote that only about four or five digits were reliable, and printed more digits "as
-a challenge for someone to do a higher-precision calculation" (Page 2013,
-[arXiv:1301.4995](https://arxiv.org/abs/1301.4995)). We took up that challenge with **ball arithmetic**: every number
-carries a guaranteed error radius, every rounding goes outward, and every infinite sum and every cut-off integral gets
-a proved bound. What comes out is not an estimate but a box that provably contains the true value. A second program,
-written blind with a different method, lands inside the box.
+**What was missing.** As far as our dated search found (arXiv, INSPIRE and Zenodo, to 17 November 2026), nobody had
+certified β or the Page time.
 
-**The idea in one picture.** Two bank accounts: the black hole's entropy and the radiation's. Every withdrawal from the
-first deposits 1.4847 times as much into the second, so the two balances cross at a fixed fraction of the black hole's
-life. **Where the picture breaks.** The radiation's "deposit" is coarse-grained entropy, which ignores the quantum links
-between the radiation and the hole. Whether the true (fine-grained) entropy really turns around at the Page time, the
-information paradox, is a question about quantum gravity that this work does not touch.
+**Where we are.** β = 1.4846916919, trapped with proof in a box 1.6 × 10⁻¹⁰ wide, so the Page time comes after 53.81%
+of the black hole's life. Every number carries a guaranteed error radius (**ball arithmetic**), and every infinite sum
+gets a proved bound on what it leaves out. A second program, written blind with a different method, lands inside the
+box. Page's model only: a large, non-spinning black hole emitting only light and gravitational waves. Checked by our
+own AI-assisted referee seats, not peer reviewed; full limits below.
 
 ![Entropy of the black hole falling and of its radiation rising over the black hole's lifetime; they cross at the certified Page time, 0.5381 of the lifetime](figures/page-time.svg)
 
@@ -44,6 +42,12 @@ information paradox, is a question about quantum gravity that this work does not
 faster. The two cross at the green dot, the Page time, 53.81% of the way through the black hole's life. The pale green
 band, the "Page curve", is what quantum theory predicts if no information is lost: Page's assumption, drawn as a
 sketch; nothing here computes or proves it.*
+
+**Why it matters.** The digits Page flagged as uncertain are settled, and the Open doors point to the next case:
+spinning black holes.
+
+**If you want to build on this.** Run the quick replay (about 2 minutes): `python tools/reproduce.py --tier quick` ends
+with `[reproduce] ALL CHECKS PASS`.
 
 ## What we found
 
