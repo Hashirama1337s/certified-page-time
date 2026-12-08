@@ -219,6 +219,7 @@ Text and data: CC BY 4.0 (`LICENSE`). Code: MIT (`LICENSE-CODE`).
 
 ## Related projects
 
+- [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel): a dark-photon cloud on a spinning black hole leaks through two tunnels whose actions differ by the Hawking temperature factor (high precision, not certified)
 - [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton): Don Page's 1978 instanton has exactly one unstable direction, proved with two replayable certificates (DOI 10.5281/zenodo.24638248).
 - [certified-quantum-ball](https://github.com/Hashirama1337s/certified-quantum-ball): the certified one-loop quantum push on the Evans-Coleman critical solution, and its sign (toward trapping)
 - [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin): the certified spin ceiling of Bowen-York black holes
