@@ -10,31 +10,50 @@ Moki & Julio · 2026 · version 1.0
 
 ## In plain words
 
-**The big question.** A black hole is not perfectly black: Stephen Hawking showed in 1974 that it glows faintly and
+**The question.** A black hole is not perfectly black: Stephen Hawking showed in 1974 that it glows faintly and
 slowly evaporates. If quantum theory is right that information is never destroyed, what fell in must start coming back
-out. Don Page pinned down the moment: when the glow holds more **entropy** (a count of hidden arrangements, the physicist's
-measure of missing information) than the black hole has left. That is the **Page time**, when a black hole stops being
-a one-way door. When does it come?
+out. Don Page pinned down the moment: when the glow holds more **entropy** (a count of hidden arrangements, the
+physicist's measure of missing information) than the black hole has left. That is the **Page time**, when a black hole
+stops being a one-way door. When does it come?
 
-**The picture.** An hourglass whose sand fluffs up as it lands. The top bulb holds the black hole's entropy, the bottom
+**The analogy.** An hourglass whose sand fluffs up as it lands. The top bulb holds the black hole's entropy, the bottom
 the glow's. Every grain that leaves the top takes about 1.4847 grains' worth of room at the bottom, so the bottom pile
-overtakes the top at a fixed moment. That ratio, β, sets the clock. **Where the picture breaks.** The sand runs faster
-as the top empties (a black hole gets hotter as it shrinks), so at the crossing, 53.81% of the way through its life, the
-hole still has 77% of its mass. And the bottom pile counts the glow on its own, ignoring its quantum links to the hole,
-so whether information really comes out then is not touched here.
+overtakes the top at a fixed moment. That ratio, called β, sets the clock. Where the picture breaks: the sand runs
+faster as the top empties (a black hole gets hotter as it shrinks), so at the crossing, 53.81% of the way through its
+life, the hole still has 77% of its mass. And the bottom pile counts the glow on its own, ignoring its quantum links to
+the hole, so whether information really comes out then is not touched here.
 
 **The surprise.** One number fixes the whole clock, and Page computed it. He judged four or five digits reliable and
 printed more "as a challenge for someone to do a higher-precision calculation" (Page 2013,
-[arXiv:1301.4995](https://arxiv.org/abs/1301.4995)). Newton (2026) had certified the gravitons' share, at 1% width.
+[arXiv:1301.4995](https://arxiv.org/abs/1301.4995)). The proved value lies just outside the rounding of both printed
+values, 1.48472 (Page 2013) and 1.48471 (Perez-Gonzalez 2025). That is not an error in either: both are floating-point
+computations without proved error bounds, and Page himself flagged those digits as uncertain.
 
-**What was missing.** As far as our dated search found (arXiv, INSPIRE and Zenodo, to 17 November 2026), nobody had
-certified β or the Page time.
+**What nobody knew.** Newton (2026) had certified the gravitons' share of the glow, at 1% width. As far as our dated
+search found (arXiv, INSPIRE and Zenodo, to 17 November 2026), nobody had certified β or the Page time.
 
-**Where we are.** β = 1.4846916919, trapped with proof in a box 1.6 × 10⁻¹⁰ wide, so the Page time comes after 53.81%
-of the black hole's life. Every number carries a guaranteed error radius (**ball arithmetic**), and every infinite sum
-gets a proved bound on what it leaves out. A second program, written blind with a different method, lands inside the
-box. Page's model only: a large, non-spinning black hole emitting only light and gravitational waves. Checked by our
-own AI-assisted referee seats, not peer reviewed; full limits below.
+**Where we are.** β = 1.4846916919, PROVED inside a box 1.6 × 10⁻¹⁰ wide, so the Page time comes after 53.81% of the
+black hole's life. Every number carries a guaranteed error radius (**ball arithmetic**), and every infinite sum gets a
+proved bound on what it leaves out. Two sealed tests, their pass rules written down and hashed before the run: the
+first FAILED, because one piece of one sum could not be closed and so no total was produced; the re-test, with the same
+predictions, held. A second program, written blind with a different method, lands inside the box, and the gravitons'
+share lands inside Newton's interval, about 2.7 × 10⁷ times narrower. One slip is on the record: the sealed rule
+compared with the rounding intervals of the printed values, but the scorer as run compared with the printed points; a
+re-score with the intervals, done after the fact, still passes. Checked by our own referee seats, not yet reviewed by a human expert.
+
+**Why it matters.** The digits Page flagged as uncertain are settled, along with the glow's power, its entropy rates
+and the hole's lifetime in his model. The same engine is the starting point for the next case: spinning black holes,
+which is how real black holes are.
+
+**Magic-trick line.** One ratio, how much entropy the glow gains for each unit the hole loses, fixes the whole clock,
+and it is now trapped to ten digits with proof.
+
+**Ceiling line.** Page's model only: a large, non-spinning black hole emitting only light and gravitational waves.
+Nothing here says whether, how or when information comes out, and the finite inequalities the proof needs are checked
+in ball arithmetic, not in a proof assistant.
+
+If you want to build on this, run the quick replay (about 2 minutes): `python tools/reproduce.py --tier quick` ends
+with `[reproduce] ALL CHECKS PASS`.
 
 ![Entropy of the black hole falling and of its radiation rising over the black hole's lifetime; they cross at the certified Page time, 0.5381 of the lifetime](figures/page-time.svg)
 
@@ -42,12 +61,6 @@ own AI-assisted referee seats, not peer reviewed; full limits below.
 faster. The two cross at the green dot, the Page time, 53.81% of the way through the black hole's life. The pale green
 band, the "Page curve", is what quantum theory predicts if no information is lost: Page's assumption, drawn as a
 sketch; nothing here computes or proves it.*
-
-**Why it matters.** The digits Page flagged as uncertain are settled, and the Open doors point to the next case:
-spinning black holes.
-
-**If you want to build on this.** Run the quick replay (about 2 minutes): `python tools/reproduce.py --tier quick` ends
-with `[reproduce] ALL CHECKS PASS`.
 
 ## What we found
 
