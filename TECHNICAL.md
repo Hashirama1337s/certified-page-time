@@ -54,7 +54,7 @@ Page time comes after **53.81% of its life**. At that moment the black hole stil
 
 Page computed β and his other constants with a computer and wrote that only about four or five digits were reliable;
 he printed more digits "as a challenge for someone to do a higher-precision calculation" (Page 2013, arXiv:1301.4995v3,
-the sentence after Eq. (2)). We took up that challenge with **ball arithmetic**: every number in the computer carries a
+the sentence after Eq. (2)). We took up that invitation with **ball arithmetic**: every number in the computer carries a
 guaranteed error radius, every rounding goes outward, and every infinite sum and every cut-off integral gets a proved
 bound. What comes out is not an estimate but a box that provably contains the true value. β lies in a box 1.6 × 10⁻¹⁰
 wide, and the Page time in one 1.8 × 10⁻¹⁰ wide.
@@ -80,7 +80,7 @@ second implementation (a different equation and method, not rigorous), 1.4846916
   t\*/t_decay ∈ [0.5381024532 ± 8.99e-11]; photon power M²P₁ ∈ [3.3638547856e-5 ± 2.57e-16]; total power α = M²(P₁ + P₂) ∈
   [3.747528778e-5 ± 1.96e-15]; photon entropy rate M·Ṡ₁ ∈ [1.2683659541e-3 ± 2.47e-14]; graviton entropy rate
   M·Ṡ₂ ∈ [1.300008786e-4 ± 5.55e-14]; graviton power M²P₂ ∈ [3.836739925e-6 ± 6.95e-16].
-- **Status.** PROVED, computer-assisted: refereed twice by an internal hostile referee seat (an internal lab check, not
+- **Status.** PROVED, computer-assisted: refereed twice by an internal strict referee seat (an internal lab check, not
   external peer review), and blind-replicated by an independent formulation (Teukolsky equation solved by the
   Mano-Suzuki-Takasugi series; not rigorous, 12 digits trusted): all seven values agree, every blind value inside our box.
 - **Also certified in the same run** (closed forms of Page's model): at the Page time the mass is

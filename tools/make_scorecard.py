@@ -107,7 +107,7 @@ def build():
            '  it was scored FAILED as sealed. HK-1b re-centres the polynomial exactly before the ball step, adds a rigorous',
            '  fallback for any piece that still fails (none did), and was sealed with the same predictions before its run.',
            '- PH6 is the null test: the same pipeline with the wrong (spin-1) potential must miss the graviton power. It does.',
-           '- After the HOLD, two internal hostile referee rounds and a blind second implementation followed; see',
+           '- After the HOLD, two internal strict referee rounds and a blind second implementation followed; see',
            '  `results/referee/` and `results/blind/`. Their checks are after the fact and change no sealed outcome.']
     with open(os.path.join(ROOT, 'SCORECARD.md'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(md) + '\n')

@@ -1,7 +1,7 @@
 # CLAIMS: every claim with its status, and every number with its source
 
 Status labels: **CERTIFIED** = computer-assisted enclosure (outward ball arithmetic) from a sealed run; **PROVED** =
-written proof checked by at least one internal hostile referee seat; **CITED** = taken from an opened source (locator in
+written proof checked by at least one internal strict referee seat; **CITED** = taken from an opened source (locator in
 paper.md, References); **PROBE** = numerical value without an enclosure; **OBSERVATION** = a remark on a printed value
 whose cause we did not test; **NOT CLAIMED**. Seal ids are the lab ledger's claim hashes (results/ledger-hawking.json).
 Referee seats are named by their report file in results/referee/.

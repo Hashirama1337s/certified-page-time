@@ -21,7 +21,7 @@ Zenodo to 17 November 2026) these are the first certified enclosures of these qu
 the graviton part of α, was certified earlier by Newton (2026) to 1% width; our independent enclosure M²P₂ ∈ [3.836739925e-6 ± 6.95e-16] lies inside
 his interval and is about 2.7 × 10⁷ times narrower. The certified β lies outside the rounding intervals of the published
 floating-point values 1.48472 and 1.48471, settling the digits Page flagged as uncertain. The result was obtained in a
-sealed (pre-registered) test after one sealed failure, refereed twice by an internal hostile referee seat, and
+sealed (pre-registered) test after one sealed failure, refereed twice by an internal strict referee seat, and
 replicated blind by an independent formulation (Teukolsky equation, Mano-Suzuki-Takasugi series; not rigorous).
 
 ## 1. Results
@@ -51,7 +51,7 @@ S*/S_BH(0) = β/(1+β) ∈ [0.5975355803 ± 7.48e-11]; t_decay = M₀³/(3α) �
 graviton-only ratios Ṡ_s/(8πP_s) ∈ [1.5002632702 ± 4.36e-11] and [1.348168161 ± 5.82e-10]. These were computed in the
 sealed run but were not sealed predictions.
 
-**Status.** Computer-assisted proof. The written proof (proofs/PROOF.md) was checked in two rounds by an internal hostile
+**Status.** Computer-assisted proof. The written proof (proofs/PROOF.md) was checked in two rounds by an internal strict
 referee seat (Section 4.3; not external peer review). An independent blind implementation agrees on all seven quantities
 (Section 4.4).
 
@@ -125,7 +125,7 @@ disjoint from Newton's interval.
 
 ### 4.3 Referee rounds
 
-An internal hostile referee seat (results/referee/REFEREE-HK1b.md) re-derived every bound that carries weight, switched
+An internal strict referee seat (results/referee/REFEREE-HK1b.md) re-derived every bound that carries weight, switched
 each error bound off to confirm that the box then misses an honest value, reproduced parts of the run byte for byte, and
 recomputed all seven quantities in floating point with its own formulation (β agrees to 1.7e-9). It required seven fixes: a written
 proof note, a self-contained comparison theorem, the large-l far-cell lemma written out, a control that can fail,
