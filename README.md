@@ -2,6 +2,8 @@
 
 **In Don Page's model of black-hole evaporation, the glow carries away 1.4846916919 units of entropy for every unit the hole loses; a computer proof traps this number in a box 1.6 × 10⁻¹⁰ wide, and with it the Page time: 53.81% of the hole's life.**
 
+![A black hole's turning point: In Page's model, when does the entropy of a black hole's glow turn around? 53.81%, of the way through the hole's life.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24327159](brand/doi.svg)](https://doi.org/10.5281/zenodo.24327159) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0
