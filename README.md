@@ -10,7 +10,34 @@ Moki & Julio · 2026 · version 1.0
 
 **Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [tools/reproduce.md](tools/reproduce.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md) · **Specialists** [TECHNICAL.md](TECHNICAL.md)
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | In Don Page's model, the entropy of a black hole's glow overtakes the hole's own after 53.81% of its life. |
+| **How sure we are** | Proved: the ratio behind it is 1.4846916919, trapped in a box 1.6 × 10⁻¹⁰ wide. Not yet reviewed by a human expert. |
+| **Still open** | Spinning black holes, and whether, how or when information really comes out. |
+
 ## In plain words
+
+**The question.** Stephen Hawking showed in 1974 that a black hole glows faintly and slowly evaporates. Don Page pinned down a key moment: when the glow holds more entropy, a count of hidden arrangements, than the hole has left. When does it come?
+
+**The analogy.** Think of an hourglass whose sand fluffs up as it lands. Every grain that leaves the top takes about 1.4847 grains' worth of room at the bottom. So the bottom pile overtakes the top at a fixed moment, well before the top runs empty.
+
+**The surprise.** One number sets the whole clock. Page computed it, trusted four or five digits, and printed more "as a challenge". The proved value lies just outside the rounding of his printed digits, and of a 2025 recomputation. That is no error: Page had said that his last digits were uncertain.
+
+**What nobody knew.** As far as our dated search found, nobody had certified this number or the moment it sets. The gravitational-wave part had been certified, to about 1 percent, by the researcher Tony Newton in 2026.
+
+**Where we are.** The number is trapped with proof to ten digits. Our first sealed test failed because one sum would not close; the second, with the same predictions, held. A separate program, written blind, lands in the same box.
+
+**Why it matters.** The uncertain digits are settled, and the same engine is the starting point for spinning black holes, which is how real ones are.
+
+**Magic-trick line.** One ratio fixes the whole clock: the crossing comes at 53.81% of the hole's life, while it still has 77% of its mass.
+
+**Ceiling line.** This is Page's model: a large, non-spinning hole that gives off only light and gravitational waves.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
 
 **The question.** A black hole is not perfectly black: Stephen Hawking showed in 1974 that it glows faintly and
 slowly evaporates. If quantum theory is right that information is never destroyed, what fell in must start coming back
@@ -53,6 +80,8 @@ and it is now trapped to ten digits with proof.
 **Ceiling line.** Page's model only: a large, non-spinning black hole emitting only light and gravitational waves.
 Nothing here says whether, how or when information comes out, and the finite inequalities the proof needs are checked
 in ball arithmetic, not in a proof assistant.
+
+</details>
 
 If you want to build on this, run the quick replay (about 2 minutes): `python tools/reproduce.py --tier quick` ends
 with `[reproduce] ALL CHECKS PASS`.
